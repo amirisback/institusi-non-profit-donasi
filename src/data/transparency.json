@@ -1,0 +1,213 @@
+{
+  "auditStatus": "Wajar Tanpa Pengecualian (WTP)",
+  "auditor": "KAP Santoso & Rekan",
+  "auditYear": 2025,
+  "lastUpdated": "2026-03-20",
+  "periods": [
+    {
+      "id": "2025-Q1",
+      "label": "Q1 2025 (Jan–Mar)",
+      "shortLabel": "Q1 '25",
+      "openingBalance": 312000000,
+      "income": 485000000,
+      "expense": 421000000,
+      "allocations": [
+        { "category": "Beasiswa Yatim & Dhuafa", "amount": 176000000 },
+        { "category": "Perpustakaan Desa", "amount": 89000000 },
+        { "category": "Renovasi Ruang Belajar", "amount": 78000000 },
+        { "category": "Pemberdayaan Relawan", "amount": 44000000 },
+        { "category": "Operasional Amanah (<10%)", "amount": 34000000 }
+      ]
+    },
+    {
+      "id": "2025-Q2",
+      "label": "Q2 2025 (Apr–Jun)",
+      "shortLabel": "Q2 '25",
+      "openingBalance": 376000000,
+      "income": 612000000,
+      "expense": 548000000,
+      "allocations": [
+        { "category": "Beasiswa Yatim & Dhuafa", "amount": 234000000 },
+        { "category": "Perpustakaan Desa", "amount": 112000000 },
+        { "category": "Renovasi Ruang Belajar", "amount": 106000000 },
+        { "category": "Pemberdayaan Relawan", "amount": 53000000 },
+        { "category": "Operasional Amanah (<10%)", "amount": 43000000 }
+      ]
+    },
+    {
+      "id": "2025-Q3",
+      "label": "Q3 2025 (Jul–Sep)",
+      "shortLabel": "Q3 '25",
+      "openingBalance": 440000000,
+      "income": 564000000,
+      "expense": 531000000,
+      "allocations": [
+        { "category": "Beasiswa Yatim & Dhuafa", "amount": 248000000 },
+        { "category": "Perpustakaan Desa", "amount": 96000000 },
+        { "category": "Renovasi Ruang Belajar", "amount": 95000000 },
+        { "category": "Pemberdayaan Relawan", "amount": 49000000 },
+        { "category": "Operasional Amanah (<10%)", "amount": 43000000 }
+      ]
+    },
+    {
+      "id": "2025-Q4",
+      "label": "Q4 2025 (Okt–Des)",
+      "shortLabel": "Q4 '25",
+      "openingBalance": 473000000,
+      "income": 748000000,
+      "expense": 672000000,
+      "allocations": [
+        { "category": "Beasiswa Yatim & Dhuafa", "amount": 274000000 },
+        { "category": "Perpustakaan Desa", "amount": 145000000 },
+        { "category": "Renovasi Ruang Belajar", "amount": 134000000 },
+        { "category": "Pemberdayaan Relawan", "amount": 65000000 },
+        { "category": "Operasional Amanah (<10%)", "amount": 54000000 }
+      ]
+    }
+  ],
+  "transactions": [
+    {
+      "id": "tx-01",
+      "date": "2025-12-28",
+      "periodId": "2025-Q4",
+      "reference": "BKK-2025-1248",
+      "description": "Penyaluran Beasiswa Pelita Tahap IV (180 siswa SD–SMA)",
+      "category": "Beasiswa Yatim & Dhuafa",
+      "type": "penyaluran",
+      "amount": 142000000,
+      "status": "Terverifikasi"
+    },
+    {
+      "id": "tx-02",
+      "date": "2025-12-22",
+      "periodId": "2025-Q4",
+      "reference": "BKM-2025-1219",
+      "description": "Rekapitulasi Donasi Publik & QRIS Desember (284 donatur)",
+      "category": "Donasi Publik",
+      "type": "penerimaan",
+      "amount": 318000000,
+      "status": "Terverifikasi"
+    },
+    {
+      "id": "tx-03",
+      "date": "2025-12-15",
+      "periodId": "2025-Q4",
+      "reference": "BKK-2025-1192",
+      "description": "Pembangunan & Pengisian Buku Taman Baca Desa Bantaeng",
+      "category": "Perpustakaan Desa",
+      "type": "penyaluran",
+      "amount": 86500000,
+      "status": "Terverifikasi"
+    },
+    {
+      "id": "tx-04",
+      "date": "2025-11-29",
+      "periodId": "2025-Q4",
+      "reference": "BKM-2025-1104",
+      "description": "Hibah Pendidikan Akhir Tahun Mitra Korporasi",
+      "category": "Mitra Lembaga",
+      "type": "penerimaan",
+      "amount": 265000000,
+      "status": "Terverifikasi"
+    },
+    {
+      "id": "tx-05",
+      "date": "2025-11-18",
+      "periodId": "2025-Q4",
+      "reference": "BKK-2025-1065",
+      "description": "Renovasi Atap & Sanitasi SDN Bojongasih Lebak",
+      "category": "Renovasi Ruang Belajar",
+      "type": "penyaluran",
+      "amount": 134000000,
+      "status": "Terverifikasi"
+    },
+    {
+      "id": "tx-06",
+      "date": "2025-10-30",
+      "periodId": "2025-Q4",
+      "reference": "BKK-2025-0982",
+      "description": "Biaya Audit KAP, Administrasi Bank & Operasional Sekretariat",
+      "category": "Operasional Amanah (<10%)",
+      "type": "penyaluran",
+      "amount": 54000000,
+      "status": "Terverifikasi"
+    },
+    {
+      "id": "tx-07",
+      "date": "2025-09-24",
+      "periodId": "2025-Q3",
+      "reference": "BKK-2025-0874",
+      "description": "Penyaluran Buku Ajar & Seragam Semester Ganjil (210 siswa)",
+      "category": "Beasiswa Yatim & Dhuafa",
+      "type": "penyaluran",
+      "amount": 148000000,
+      "status": "Terverifikasi"
+    },
+    {
+      "id": "tx-08",
+      "date": "2025-09-12",
+      "periodId": "2025-Q3",
+      "reference": "BKM-2025-0811",
+      "description": "Rekapitulasi Donasi Rutin Bulanan & Infak Pendidikan",
+      "category": "Donasi Publik",
+      "type": "penerimaan",
+      "amount": 324000000,
+      "status": "Terverifikasi"
+    },
+    {
+      "id": "tx-09",
+      "date": "2025-08-19",
+      "periodId": "2025-Q3",
+      "reference": "BKK-2025-0745",
+      "description": "Pelatihan & Mobilisasi 24 Relawan Pengajar Batch 7",
+      "category": "Pemberdayaan Relawan",
+      "type": "penyaluran",
+      "amount": 49000000,
+      "status": "Terverifikasi"
+    },
+    {
+      "id": "tx-10",
+      "date": "2025-06-27",
+      "periodId": "2025-Q2",
+      "reference": "BKK-2025-0589",
+      "description": "Beasiswa Kenaikan Kelas & Perlengkapan Sekolah Baru",
+      "category": "Beasiswa Yatim & Dhuafa",
+      "type": "penyaluran",
+      "amount": 168000000,
+      "status": "Terverifikasi"
+    },
+    {
+      "id": "tx-11",
+      "date": "2025-05-14",
+      "periodId": "2025-Q2",
+      "reference": "BKM-2025-0490",
+      "description": "Donasi Publik Kampanye Hari Pendidikan Nasional",
+      "category": "Donasi Publik",
+      "type": "penerimaan",
+      "amount": 385000000,
+      "status": "Terverifikasi"
+    },
+    {
+      "id": "tx-12",
+      "date": "2025-03-21",
+      "periodId": "2025-Q1",
+      "reference": "BKK-2025-0244",
+      "description": "Pengiriman 2.200 Buku & Rak Taman Baca Wilayah NTT",
+      "category": "Perpustakaan Desa",
+      "type": "penyaluran",
+      "amount": 89000000,
+      "status": "Terverifikasi"
+    },
+    {
+      "id": "tx-13",
+      "date": "2025-02-18",
+      "periodId": "2025-Q1",
+      "reference": "BKM-2025-0162",
+      "description": "Donasi Publik & Zakat/Infak Pendidikan Q1",
+      "category": "Donasi Publik",
+      "type": "penerimaan",
+      "amount": 485000000,
+      "status": "Terverifikasi"
+    }
+  ]
+}

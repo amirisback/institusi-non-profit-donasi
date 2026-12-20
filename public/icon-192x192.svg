@@ -1,4 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192">
-  <rect width="192" height="192" fill="#000000"/>
-  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="64" fill="#ffffff">App</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192" fill="none">
+  <rect width="192" height="192" rx="40" fill="#065f46"/>
+  <path d="M96 42C112 62 114 82 96 98C78 82 80 62 96 42Z" fill="#fbbf24"/>
+  <path d="M96 58C104 68 105 79 96 88C87 79 88 68 96 58Z" fill="#fef3c7"/>
+  <path d="M96 146C78 134 52 130 32 136V92C52 86 78 90 96 102V146Z" fill="#ecfdf5"/>
+  <path d="M96 146C114 134 140 130 160 136V92C140 86 114 90 96 102V146Z" fill="#fef3c7"/>
 </svg>

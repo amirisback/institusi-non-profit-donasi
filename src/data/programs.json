@@ -1,0 +1,424 @@
+[
+  {
+    "id": "prog-beasiswa-pelita",
+    "slug": "beasiswa-pelita-yatim-dhuafa",
+    "title": "Beasiswa Pelita Negeri untuk 250 Anak Yatim & Dhuafa",
+    "category": "Beasiswa",
+    "location": "Jawa Barat, NTT & Lampung",
+    "image": "/images/program-beasiswa.svg",
+    "summary": "Menjamin biaya pendidikan tahunan, seragam lengkap, sepatu, buku pelajaran, serta bimbingan belajar bulanan bagi 250 siswa yatim dan dhuafa.",
+    "story": [
+      "Di pelosok Kabupaten Garut hingga pedalaman Timor Tengah Selatan, banyak anak berprestasi terpaksa berhenti sekolah bukan karena kurang semangat, melainkan karena orang tua atau wali tidak mampu membayar perlengkapan dasar tahun ajaran baru.",
+      "Program Beasiswa Pelita Negeri memastikan setiap anak penerima mendapatkan dukungan komprehensif selama satu tahun penuh: SPP/biaya sekolah, dua pasang seragam, buku tulis dan cetak, sepatu, serta kelas pendampingan rutin bersama relawan pengajar setiap akhir pekan.",
+      "Seluruh dana disalurkan langsung melalui rekening sekolah atau koperasi seragam setempat dengan kwitansi terverifikasi dan laporan perkembangan belajar setiap semester kepada donatur."
+    ],
+    "beneficiariesCount": 250,
+    "targetAmount": 350000000,
+    "collectedAmount": 276500000,
+    "baseDonorCount": 418,
+    "daysLeft": 24,
+    "featured": true,
+    "status": "Aktif",
+    "budgetItems": [
+      {
+        "label": "Biaya Pendidikan & SPP Tahunan (250 siswa)",
+        "amount": 180000000
+      },
+      {
+        "label": "Paket Seragam, Sepatu & Tas Sekolah",
+        "amount": 85000000
+      },
+      {
+        "label": "Buku Pelajaran & Alat Tulis Semesteran",
+        "amount": 55000000
+      },
+      {
+        "label": "Bimbingan Belajar & Evaluasi Relawan",
+        "amount": 30000000
+      }
+    ],
+    "updates": [
+      {
+        "id": "u1",
+        "date": "2026-03-18",
+        "title": "Penyaluran Tahap II untuk 110 Siswa di Garut",
+        "description": "Sebanyak 110 paket seragam, tas, dan biaya sekolah semester genap telah diserahkan langsung di SDN Sukamaju dan MTs Al-Hikmah.",
+        "amountDisbursed": 112000000,
+        "status": "Tersalurkan"
+      },
+      {
+        "id": "u2",
+        "date": "2026-02-05",
+        "title": "Verifikasi Lapangan 60 Calon Penerima Baru di NTT",
+        "description": "Tim relawan bersama perangkat desa menyelesaikan survei rumah tangga dan validasi surat keterangan sekolah.",
+        "amountDisbursed": 14500000,
+        "status": "Verifikasi"
+      },
+      {
+        "id": "u3",
+        "date": "2026-01-12",
+        "title": "Pembukaan Batch Beasiswa Tahun 2026",
+        "description": "Target 250 penerima manfaat ditetapkan bersama dewan pembina setelah audit tutup buku 2025.",
+        "amountDisbursed": 0,
+        "status": "Perencanaan"
+      }
+    ],
+    "recentDonors": [
+      {
+        "id": "d1",
+        "name": "Hamba Allah",
+        "isAnonymous": true,
+        "amount": 1500000,
+        "frequency": "sekali",
+        "message": "Semoga menjadi ilmu yang bermanfaat dan anak-anak tetap semangat belajar.",
+        "date": "2026-03-22"
+      },
+      {
+        "id": "d2",
+        "name": "Rina Suryani",
+        "isAnonymous": false,
+        "amount": 500000,
+        "frequency": "rutin",
+        "message": "Titip doa untuk kesehatan keluarga dan kelancaran studi adik-adik di sana.",
+        "date": "2026-03-21"
+      },
+      {
+        "id": "d3",
+        "name": "Keluarga Besar Hendrawan",
+        "isAnonymous": false,
+        "amount": 2500000,
+        "frequency": "sekali",
+        "message": "Barakallahu fiikum, terima kasih atas laporan transparansinya yang rapi.",
+        "date": "2026-03-19"
+      }
+    ]
+  },
+  {
+    "id": "prog-perpustakaan-desa",
+    "slug": "perpustakaan-desa-membaca-nusantara",
+    "title": "Bangun 10 Perpustakaan Desa & 5.000 Buku Anak",
+    "category": "Perpustakaan",
+    "location": "Sulawesi Selatan, Maluku & NTB",
+    "image": "/images/program-perpustakaan.svg",
+    "summary": "Menghadirkan pojok baca ramah anak lengkap dengan rak kayu lokal, 500 buku cerita bermutu per desa, tikar baca, dan pelatihan pustakawan warga.",
+    "story": [
+      "Di sepuluh desa pesisir dan pegunungan binaan kami, anak-anak masih mengandalkan buku paket lusuh tanpa bacaan pengayaan yang menumbuhkan imajinasi serta kecintaan membaca.",
+      "Melalui inisiatif Perpustakaan Desa Membaca Nusantara, setiap balai warga akan diubah menjadi ruang literasi yang terang, rapi, dan hangat dengan rak buatan pengrajin lokal serta kurasi buku fiksi, sains populer, dan ensiklopedia bergambar.",
+      "Setiap desa juga mendapatkan dua orang fasilitator lokal yang dilatih mengelola peminjaman buku, klub mendongeng mingguan, dan pelaporan kunjungan bulanan."
+    ],
+    "beneficiariesCount": 1450,
+    "targetAmount": 220000000,
+    "collectedAmount": 162800000,
+    "baseDonorCount": 294,
+    "daysLeft": 31,
+    "featured": true,
+    "status": "Aktif",
+    "budgetItems": [
+      {
+        "label": "Pengadaan 5.000 Buku Bacaan Anak & Remaja",
+        "amount": 115000000
+      },
+      {
+        "label": "Pembuatan Rak Kayu, Meja Baca & Karpet",
+        "amount": 60000000
+      },
+      {
+        "label": "Ongkos Kirim Logistik ke Wilayah Kepulauan",
+        "amount": 28000000
+      },
+      {
+        "label": "Pelatihan 20 Pustakawan Warga & Modul",
+        "amount": 17000000
+      }
+    ],
+    "updates": [
+      {
+        "id": "u4",
+        "date": "2026-03-14",
+        "title": "Peresmian Taman Baca ke-6 di Desa Maros Baru",
+        "description": "500 buku baru dan 4 rak kayu telah terpasang. Sebanyak 86 anak hadir pada sesi dongeng perdana.",
+        "amountDisbursed": 22400000,
+        "status": "Tersalurkan"
+      },
+      {
+        "id": "u5",
+        "date": "2026-02-20",
+        "title": "Pengiriman Peti Buku Jalur Laut ke Maluku Tengah",
+        "description": "Sebanyak 1.500 eksemplar buku terkurasi dalam kemasan kedap air telah dikirim melalui pelabuhan Tanjung Priok.",
+        "amountDisbursed": 38900000,
+        "status": "Tersalurkan"
+      }
+    ],
+    "recentDonors": [
+      {
+        "id": "d4",
+        "name": "Hamba Allah",
+        "isAnonymous": true,
+        "amount": 250000,
+        "frequency": "rutin",
+        "message": "Semoga lahir banyak generasi cinta ilmu dari desa-desa Nusantara.",
+        "date": "2026-03-20"
+      },
+      {
+        "id": "d5",
+        "name": "Dimas Prasetyo",
+        "isAnonymous": false,
+        "amount": 1000000,
+        "frequency": "sekali",
+        "message": "Semangat membangun literasi dari pinggiran negeri!",
+        "date": "2026-03-18"
+      }
+    ]
+  },
+  {
+    "id": "prog-renovasi-kelas",
+    "slug": "renovasi-ruang-kelas-layak-belajar",
+    "title": "Renovasi 4 Ruang Kelas & Sanitasi Sekolah Dasar",
+    "category": "Fasilitas",
+    "location": "Kab. Pandeglang & Lebak, Banten",
+    "image": "/images/program-renovasi.svg",
+    "summary": "Memperbaiki atap bocor, dinding retak, lantai kelas, pencahayaan alami, serta membangun fasilitas toilet bersih dan tempat cuci tangan layak.",
+    "story": [
+      "Setiap musim hujan tiba, siswa di dua sekolah dasar mitra di Lebak harus menggeser meja menghindari tetesan air dari rangka atap kayu yang sudah rapuh. Toilet sekolah pun belum memiliki aliran air bersih yang memadai.",
+      "Program renovasi ini berfokus pada keamanan struktur bangunan: penggantian rangka atap baja ringan, plafon sehat, perbaikan lantai keramik, ventilasi silang yang terang, serta pembangunan 2 unit MCK bersih lengkap dengan tandon air.",
+      "Proses pengerjaan melibatkan tukang dan warga desa secara padat karya sehingga turut menggerakkan ekonomi lokal sambil menjaga pengawasan mutu secara langsung."
+    ],
+    "beneficiariesCount": 192,
+    "targetAmount": 420000000,
+    "collectedAmount": 319200000,
+    "baseDonorCount": 512,
+    "daysLeft": 19,
+    "featured": true,
+    "status": "Aktif",
+    "budgetItems": [
+      {
+        "label": "Rangka Atap Baja Ringan, Genteng & Plafon",
+        "amount": 190000000
+      },
+      {
+        "label": "Perbaikan Dinding, Lantai & Jendela Ventilasi",
+        "amount": 115000000
+      },
+      {
+        "label": "Pembangunan Sanitasi MCK & Tandon Air Bersih",
+        "amount": 75000000
+      },
+      {
+        "label": "Meja-Kursi Pengganti & Papan Tulis Baru",
+        "amount": 40000000
+      }
+    ],
+    "updates": [
+      {
+        "id": "u6",
+        "date": "2026-03-16",
+        "title": "Pemasangan Rangka Atap Kelas 1–2 Selesai 100%",
+        "description": "Tim teknis dan komite sekolah menuntaskan pemasangan rangka baja ringan dengan pengawasan keselamatan kerja.",
+        "amountDisbursed": 148000000,
+        "status": "Tersalurkan"
+      },
+      {
+        "id": "u7",
+        "date": "2026-02-26",
+        "title": "Pengiriman Material & Pengecoran Pondasi Sanitasi",
+        "description": "Material pasir, semen, dan bata ringan tiba di lokasi. Warga desa bahu-membahu menyiapkan lahan MCK.",
+        "amountDisbursed": 72000000,
+        "status": "Tersalurkan"
+      }
+    ],
+    "recentDonors": [
+      {
+        "id": "d6",
+        "name": "Hamba Allah",
+        "isAnonymous": true,
+        "amount": 500000,
+        "frequency": "sekali",
+        "message": "Semoga ruang belajarnya aman, terang, dan berkah.",
+        "date": "2026-03-22"
+      },
+      {
+        "id": "d7",
+        "name": "Nurul Hidayati",
+        "isAnonymous": false,
+        "amount": 100000,
+        "frequency": "rutin",
+        "message": "Ikut patungan rutin untuk anak-anak kita di Banten.",
+        "date": "2026-03-19"
+      }
+    ]
+  },
+  {
+    "id": "prog-relawan-pengajar",
+    "slug": "pemberdayaan-relawan-pengajar-pelosok",
+    "title": "Pemberdayaan 60 Relawan Pengajar Muda Pelosok",
+    "category": "Beasiswa",
+    "location": "Kalimantan Barat & Papua Barat",
+    "image": "/images/program-relawan.svg",
+    "summary": "Mendukung biaya pembekalan pedagogi, perlengkapan mengajar, jaminan kesehatan dasar, dan transportasi penugasan relawan selama 6 bulan.",
+    "story": [
+      "Banyak sekolah dasar terpencil hanya memiliki dua atau tiga guru tetap untuk enam rombongan belajar. Kehadiran relawan pengajar muda sangat membantu menutup kekurangan tenaga pendidik sekaligus membawa metode ajar kreatif.",
+      "Dana kampanye ini digunakan sepenuhnya untuk kebutuhan lapangan relawan: pelatihan pra-tugas, modul ajar numerasi dan literasi, asuransi kesehatan dasar, serta logistik pengajaran di desa penempatan.",
+      "Setiap bulan, relawan mengirimkan catatan evaluasi kelas sehingga progres belajar siswa dapat dipantau secara terukur oleh yayasan dan donatur."
+    ],
+    "beneficiariesCount": 980,
+    "targetAmount": 180000000,
+    "collectedAmount": 118800000,
+    "baseDonorCount": 209,
+    "daysLeft": 40,
+    "featured": false,
+    "status": "Aktif",
+    "budgetItems": [
+      {
+        "label": "Transportasi & Logistik Penempatan 60 Relawan",
+        "amount": 78000000
+      },
+      {
+        "label": "Pelatihan Pedagogi & Modul Mengajar",
+        "amount": 42000000
+      },
+      {
+        "label": "Tunjangan Kesehatan & Kit Keselamatan",
+        "amount": 36000000
+      },
+      {
+        "label": "Kit Alat Peraga Matematika & Literasi",
+        "amount": 24000000
+      }
+    ],
+    "updates": [
+      {
+        "id": "u8",
+        "date": "2026-03-10",
+        "title": "Batch 8: 20 Relawan Diberangkatkan ke Ketapang",
+        "description": "Setelah 7 hari pelatihan intensif di Jakarta, 20 relawan mulai bertugas di 8 sekolah dasar desa.",
+        "amountDisbursed": 56000000,
+        "status": "Tersalurkan"
+      }
+    ],
+    "recentDonors": [
+      {
+        "id": "d8",
+        "name": "Farhan Maulana",
+        "isAnonymous": false,
+        "amount": 300000,
+        "frequency": "sekali",
+        "message": "Terima kasih para relawan yang rela mengajar ke pelosok.",
+        "date": "2026-03-17"
+      }
+    ]
+  },
+  {
+    "id": "prog-sarapan-gizi",
+    "slug": "sarapan-gizi-sehat-anak-sekolah",
+    "title": "Paket Sarapan Gizi Sehat untuk 300 Siswa",
+    "category": "Kemanusiaan",
+    "location": "Bogor Selatan, Indramayu & Lombok Timur",
+    "image": "/images/program-gizi.svg",
+    "summary": "Menyediakan sarapan bergizi seimbang 3 kali seminggu yang dimasak langsung oleh dapur ibu-ibu komunitas sekolah menggunakan bahan lokal segar.",
+    "story": [
+      "Konsentrasi belajar menurun drastis ketika anak datang ke sekolah dengan perut kosong. Di beberapa wilayah binaan, sebagian siswa berjalan kaki jauh hanya dengan bekal air putih.",
+      "Program Sarapan Gizi Sehat menggandeng kader posyandu dan orang tua murid untuk menyiapkan menu bergizi — nasi hangat, protein telur/ikan lokal, sayur segar, dan buah musiman — sekaligus menjaga transparansi biaya bahan pangan setiap pekan."
+    ],
+    "beneficiariesCount": 300,
+    "targetAmount": 150000000,
+    "collectedAmount": 124500000,
+    "baseDonorCount": 367,
+    "daysLeft": 15,
+    "featured": false,
+    "status": "Aktif",
+    "budgetItems": [
+      {
+        "label": "Bahan Pangan Segar & Protein Lokal (1 semester)",
+        "amount": 105000000
+      },
+      {
+        "label": "Peralatan Dapur Komunitas & Wadah Ramah Lingkungan",
+        "amount": 25000000
+      },
+      {
+        "label": "Distribusi & Pemantauan Status Gizi Berkala",
+        "amount": 20000000
+      }
+    ],
+    "updates": [
+      {
+        "id": "u9",
+        "date": "2026-03-20",
+        "title": "Distribusi Pekan ke-10 di Lombok Timur",
+        "description": "Total 3.000 porsi sarapan sehat telah dibagikan kepada 100 siswa di tiga dusun dengan bahan dari petani sekitar.",
+        "amountDisbursed": 28500000,
+        "status": "Tersalurkan"
+      }
+    ],
+    "recentDonors": [
+      {
+        "id": "d9",
+        "name": "Hamba Allah",
+        "isAnonymous": true,
+        "amount": 200000,
+        "frequency": "rutin",
+        "message": "Untuk sarapan anak-anak hebat supaya kuat belajar.",
+        "date": "2026-03-21"
+      }
+    ]
+  },
+  {
+    "id": "prog-kelas-digital",
+    "slug": "lab-literasi-digital-tenaga-surya",
+    "title": "Pojok Komputer & Internet Surya untuk Sekolah Desa",
+    "category": "Fasilitas",
+    "location": "Sumba Timur & Alor, NTT",
+    "image": "/images/program-digital.svg",
+    "summary": "Melengkapi 3 sekolah menengah desa dengan perangkat komputer hemat daya, panel surya cadangan, dan modul keterampilan digital dasar.",
+    "story": [
+      "Asesmen sekolah berbasis komputer menjadi tantangan berat bagi siswa di wilayah yang masih mengalami keterbatasan listrik dan perangkat belajar.",
+      "Melalui Pojok Komputer Surya, kami menghadirkan 15 unit laptop refurbished bergaransi, router internet satelit komunitas, serta panel surya 2 kWp agar siswa dapat belajar mengetik, membuat presentasi, dan mengakses buku digital secara mandiri."
+    ],
+    "beneficiariesCount": 410,
+    "targetAmount": 260000000,
+    "collectedAmount": 143000000,
+    "baseDonorCount": 182,
+    "daysLeft": 48,
+    "featured": false,
+    "status": "Aktif",
+    "budgetItems": [
+      {
+        "label": "15 Unit Laptop Edukasi & Meja Komputer",
+        "amount": 135000000
+      },
+      {
+        "label": "Sistem Panel Surya & Baterai Cadangan",
+        "amount": 75000000
+      },
+      {
+        "label": "Instalasi Internet & Perangkat Jaringan",
+        "amount": 32000000
+      },
+      {
+        "label": "Pelatihan Guru TIK & Perawatan 1 Tahun",
+        "amount": 18000000
+      }
+    ],
+    "updates": [
+      {
+        "id": "u10",
+        "date": "2026-03-08",
+        "title": "Survei Teknis Kelistrikan di SMP Negeri Satap",
+        "description": "Tim teknik energi surya telah menentukan posisi atap terbaik untuk instalasi panel berkapasitas 2 kWp.",
+        "amountDisbursed": 8500000,
+        "status": "Verifikasi"
+      }
+    ],
+    "recentDonors": [
+      {
+        "id": "d10",
+        "name": "Komunitas Alumni Teknik 14",
+        "isAnonymous": false,
+        "amount": 5000000,
+        "frequency": "sekali",
+        "message": "Semoga membuka akses teknologi merata bagi pelajar Indonesia Timur.",
+        "date": "2026-03-16"
+      }
+    ]
+  }
+]

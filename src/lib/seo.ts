@@ -8,7 +8,8 @@ import { i18n } from "@/i18n/config";
 // Base URL for the site — update in .env for production (trailing slashes stripped)
 const rawSiteUrl = process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000";
 const SITE_URL = rawSiteUrl.replace(/\/+$/, "");
-const SITE_NAME = process.env.NEXT_PUBLIC_APP_NAME || "Amir App";
+const SITE_NAME =
+  process.env.NEXT_PUBLIC_APP_NAME || "Yayasan Cahaya Ilmu Nusantara";
 
 export const seoConfig = {
   siteUrl: SITE_URL,
@@ -60,7 +61,7 @@ export function generateOgMetadata({
     url: `${seoConfig.siteUrl}${cleanPath === "/" ? "" : cleanPath}`,
     images: images ?? [
       {
-        url: `${seoConfig.siteUrl}/og-image.png`,
+        url: `${seoConfig.siteUrl}/images/hero-community.svg`,
         width: 1200,
         height: 630,
         alt: title,
@@ -85,7 +86,7 @@ export function generateTwitterMetadata({
     card: "summary_large_image",
     title,
     description,
-    images: images ?? [`${seoConfig.siteUrl}/og-image.png`],
+    images: images ?? [`${seoConfig.siteUrl}/images/hero-community.svg`],
   };
 }
 
@@ -103,7 +104,7 @@ export function generateWebsiteJsonLd(locale: Locale): Record<string, unknown> {
       "@type": "SearchAction",
       target: {
         "@type": "EntryPoint",
-        urlTemplate: `${seoConfig.siteUrl}/search?q={search_term_string}`,
+        urlTemplate: `${seoConfig.siteUrl}/pengumuman?q={search_term_string}`,
       },
       "query-input": "required name=search_term_string",
     },
@@ -118,8 +119,24 @@ export function generateOrganizationJsonLd(): Record<string, unknown> {
     "@context": "https://schema.org",
     "@type": "Organization",
     name: seoConfig.siteName,
+    alternateName: "Cahaya Ilmu Nusantara",
     url: seoConfig.siteUrl,
     logo: `${seoConfig.siteUrl}/icon-512x512.svg`,
+    address: {
+      "@type": "PostalAddress",
+      streetAddress: "Jl. Kemang Timur No. 48, Bangka, Mampang Prapatan",
+      addressLocality: "Jakarta Selatan",
+      addressRegion: "DKI Jakarta",
+      postalCode: "12730",
+      addressCountry: "ID",
+    },
+    contactPoint: {
+      "@type": "ContactPoint",
+      telephone: "+62-21-7194-8820",
+      contactType: "customer service",
+      areaServed: "ID",
+      availableLanguage: ["Indonesian", "English"],
+    },
   };
 }
 

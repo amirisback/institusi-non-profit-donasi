@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ecf5f0"/>
+      <stop offset="100%" stop-color="#e1eee7"/>
+    </linearGradient>
+    <linearGradient id="sun" x1="400" y1="80" x2="400" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#fcd34d" stop-opacity="0.85"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.18"/>
+    </linearGradient>
+    <linearGradient id="hill1" x1="0" y1="360" x2="800" y2="540" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#065f46"/>
+      <stop offset="100%" stop-color="#044735"/>
+    </linearGradient>
+    <linearGradient id="hill2" x1="0" y1="410" x2="800" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0d7a5b"/>
+      <stop offset="100%" stop-color="#065f46"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="600" rx="28" fill="url(#bg)"/>
+  <circle cx="400" cy="215" r="145" fill="url(#sun)"/>
+  <circle cx="400" cy="215" r="96" fill="#fef3c7" fill-opacity="0.72"/>
+
+  <!-- Subtle architectural arches in background -->
+  <path d="M120 430V260C120 185 180 125 255 125H545C620 125 680 185 680 260V430" stroke="#065f46" stroke-opacity="0.12" stroke-width="2"/>
+  <circle cx="192" cy="148" r="7" fill="#d97706" fill-opacity="0.35"/>
+  <circle cx="614" cy="176" r="10" fill="#065f46" fill-opacity="0.16"/>
+  <circle cx="566" cy="102" r="5" fill="#d97706" fill-opacity="0.45"/>
+  <circle cx="240" cy="96" r="4" fill="#065f46" fill-opacity="0.25"/>
+
+  <!-- Village school pavilion -->
+  <g transform="translate(260, 210)">
+    <rect x="38" y="88" width="204" height="106" rx="8" fill="#ffffff" stroke="#065f46" stroke-width="3"/>
+    <path d="M14 92L140 24L266 92H14Z" fill="#065f46"/>
+    <path d="M36 92L140 37L244 92H36Z" fill="#0b7a5c"/>
+    <rect x="116" y="128" width="48" height="66" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="2.5"/>
+    <path d="M140 128V194" stroke="#b45309" stroke-width="2"/>
+    <rect x="58" y="114" width="38" height="36" rx="5" fill="#e6f2ec" stroke="#065f46" stroke-width="2.5"/>
+    <rect x="184" y="114" width="38" height="36" rx="5" fill="#e6f2ec" stroke="#065f46" stroke-width="2.5"/>
+    <line x1="77" y1="114" x2="77" y2="150" stroke="#065f46" stroke-width="2"/>
+    <line x1="58" y1="132" x2="96" y2="132" stroke="#065f46" stroke-width="2"/>
+    <line x1="203" y1="114" x2="203" y2="150" stroke="#065f46" stroke-width="2"/>
+    <line x1="184" y1="132" x2="222" y2="132" stroke="#065f46" stroke-width="2"/>
+    <!-- Flag -->
+    <line x1="140" y1="24" x2="140" y2="-18" stroke="#b45309" stroke-width="3" stroke-linecap="round"/>
+    <path d="M140 -16L176 -6L140 4Z" fill="#d97706"/>
+  </g>
+
+  <!-- Stylized trees -->
+  <g transform="translate(120, 290)">
+    <rect x="34" y="76" width="12" height="60" rx="5" fill="#7c5332"/>
+    <circle cx="40" cy="54" r="34" fill="#0d7a5b"/>
+    <circle cx="18" cy="68" r="22" fill="#065f46"/>
+    <circle cx="60" cy="68" r="22" fill="#10936d"/>
+  </g>
+  <g transform="translate(612, 300)">
+    <rect x="28" y="68" width="11" height="54" rx="5" fill="#7c5332"/>
+    <circle cx="34" cy="48" r="30" fill="#0d7a5b"/>
+    <circle cx="52" cy="62" r="19" fill="#065f46"/>
+    <circle cx="16" cy="62" r="19" fill="#10936d"/>
+  </g>
+
+  <!-- Rolling Nusantara hills -->
+  <path d="M0 420C140 365 290 438 440 400C590 362 700 415 800 385V600H0V420Z" fill="url(#hill1)"/>
+  <path d="M0 470C170 430 330 492 505 450C645 418 730 448 800 435V600H0V470Z" fill="url(#hill2)"/>
+
+  <!-- Radiant open book emblem in foreground -->
+  <g transform="translate(278, 412)">
+    <path d="M122 108C92 88 46 82 4 92V24C46 14 92 20 122 40V108Z" fill="#ffffff" stroke="#064e3b" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M122 108C152 88 198 82 240 92V24C198 14 152 20 122 40V108Z" fill="#fffbeb" stroke="#064e3b" stroke-width="3" stroke-linejoin="round"/>
+    <path d="M26 44C54 38 84 41 104 52" stroke="#065f46" stroke-width="3" stroke-linecap="round" stroke-opacity="0.45"/>
+    <path d="M26 62C54 56 84 59 104 70" stroke="#065f46" stroke-width="3" stroke-linecap="round" stroke-opacity="0.45"/>
+    <path d="M218 44C190 38 160 41 140 52" stroke="#b45309" stroke-width="3" stroke-linecap="round" stroke-opacity="0.5"/>
+    <path d="M218 62C190 56 160 59 140 70" stroke="#b45309" stroke-width="3" stroke-linecap="round" stroke-opacity="0.5"/>
+    <!-- Light flame above book -->
+    <path d="M122 -18C136 -2 138 14 122 28C106 14 108 -2 122 -18Z" fill="#f59e0b"/>
+    <path d="M122 -6C129 3 130 12 122 20C114 12 115 3 122 -6Z" fill="#fef3c7"/>
+  </g>
+
+  <!-- Minimal floating transparency badge card -->
+  <g transform="translate(528, 76)">
+    <rect width="196" height="74" rx="14" fill="#ffffff" stroke="#d5e0da" stroke-width="2"/>
+    <circle cx="32" cy="37" r="16" fill="#ecfdf5"/>
+    <path d="M25 37L30 42L40 31" stroke="#065f46" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="60" y="24" width="110" height="10" rx="5" fill="#065f46" fill-opacity="0.85"/>
+    <rect x="60" y="42" width="76" height="8" rx="4" fill="#d97706" fill-opacity="0.7"/>
+  </g>
+
+  <!-- Minimal floating scholar card -->
+  <g transform="translate(68, 92)">
+    <rect width="168" height="68" rx="14" fill="#ffffff" stroke="#d5e0da" stroke-width="2"/>
+    <circle cx="30" cy="34" r="15" fill="#fef3c7"/>
+    <path d="M30 24L33 31H40L34.5 35.2L36.5 42L30 38L23.5 42L25.5 35.2L20 31H27L30 24Z" fill="#b45309"/>
+    <rect x="56" y="22" width="88" height="9" rx="4.5" fill="#065f46" fill-opacity="0.8"/>
+    <rect x="56" y="38" width="60" height="7" rx="3.5" fill="#465f55" fill-opacity="0.45"/>
+  </g>
+</svg>

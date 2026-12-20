@@ -1,4 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-  <rect width="512" height="512" fill="#000000"/>
-  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle" font-family="Arial, sans-serif" font-weight="bold" font-size="120" fill="#ffffff">PWA</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" fill="none">
+  <rect width="512" height="512" rx="108" fill="#065f46"/>
+  <path d="M256 106C300 160 306 212 256 254C206 212 212 160 256 106Z" fill="#fbbf24"/>
+  <path d="M256 148C278 176 281 206 256 230C231 206 234 176 256 148Z" fill="#fef3c7"/>
+  <path d="M256 392C206 360 136 350 84 366V246C136 230 206 240 256 272V392Z" fill="#ecfdf5"/>
+  <path d="M256 392C306 360 376 350 428 366V246C376 230 306 240 256 272V392Z" fill="#fef3c7"/>
 </svg>

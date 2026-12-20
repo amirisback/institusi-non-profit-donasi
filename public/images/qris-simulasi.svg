@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 320" width="280" height="320" fill="none">
+  <rect width="280" height="320" rx="16" fill="#ffffff" stroke="#d5e0da" stroke-width="2"/>
+  <rect x="0" y="0" width="280" height="54" rx="16" fill="#065f46"/>
+  <rect x="0" y="34" width="280" height="20" fill="#065f46"/>
+  <text x="140" y="30" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="16" fill="#ffffff">QRIS RESMI LEMBAGA</text>
+  <text x="140" y="47" text-anchor="middle" font-family="Arial, sans-serif" font-size="9" fill="#d1fae5">YAYASAN CAHAYA ILMU NUSANTARA</text>
+
+  <!-- Simulated crisp QR matrix -->
+  <g transform="translate(50, 74)">
+    <rect width="180" height="180" rx="8" fill="#f9faf9" stroke="#e2e8f0" stroke-width="1.5"/>
+    <!-- Finder TL -->
+    <rect x="14" y="14" width="44" height="44" rx="4" fill="#0d1b16"/>
+    <rect x="21" y="21" width="30" height="30" rx="2" fill="#ffffff"/>
+    <rect x="28" y="28" width="16" height="16" rx="1" fill="#065f46"/>
+    <!-- Finder TR -->
+    <rect x="122" y="14" width="44" height="44" rx="4" fill="#0d1b16"/>
+    <rect x="129" y="21" width="30" height="30" rx="2" fill="#ffffff"/>
+    <rect x="136" y="28" width="16" height="16" rx="1" fill="#065f46"/>
+    <!-- Finder BL -->
+    <rect x="14" y="122" width="44" height="44" rx="4" fill="#0d1b16"/>
+    <rect x="21" y="129" width="30" height="30" rx="2" fill="#ffffff"/>
+    <rect x="28" y="136" width="16" height="16" rx="1" fill="#065f46"/>
+    <!-- Data modules -->
+    <rect x="70" y="16" width="10" height="10" fill="#0d1b16"/>
+    <rect x="86" y="16" width="10" height="10" fill="#0d1b16"/>
+    <rect x="102" y="28" width="10" height="10" fill="#0d1b16"/>
+    <rect x="70" y="38" width="10" height="10" fill="#0d1b16"/>
+    <rect x="86" y="48" width="10" height="10" fill="#0d1b16"/>
+    <rect x="16" y="72" width="10" height="10" fill="#0d1b16"/>
+    <rect x="34" y="72" width="10" height="10" fill="#0d1b16"/>
+    <rect x="52" y="88" width="10" height="10" fill="#0d1b16"/>
+    <rect x="16" y="96" width="10" height="10" fill="#0d1b16"/>
+    <rect x="72" y="72" width="14" height="14" fill="#065f46"/>
+    <rect x="94" y="72" width="14" height="14" fill="#0d1b16"/>
+    <rect x="118" y="72" width="10" height="10" fill="#0d1b16"/>
+    <rect x="142" y="72" width="14" height="14" fill="#0d1b16"/>
+    <rect x="156" y="92" width="10" height="10" fill="#0d1b16"/>
+    <rect x="122" y="92" width="14" height="14" fill="#065f46"/>
+    <rect x="70" y="98" width="12" height="12" fill="#0d1b16"/>
+    <rect x="94" y="98" width="12" height="12" fill="#b45309"/>
+    <rect x="72" y="122" width="12" height="12" fill="#0d1b16"/>
+    <rect x="96" y="122" width="12" height="12" fill="#0d1b16"/>
+    <rect x="118" y="122" width="12" height="12" fill="#0d1b16"/>
+    <rect x="142" y="122" width="22" height="12" fill="#065f46"/>
+    <rect x="72" y="146" width="22" height="12" fill="#0d1b16"/>
+    <rect x="106" y="146" width="12" height="12" fill="#0d1b16"/>
+    <rect x="130" y="146" width="14" height="14" fill="#0d1b16"/>
+    <rect x="154" y="146" width="12" height="12" fill="#0d1b16"/>
+  </g>
+
+  <text x="140" y="278" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="11" fill="#0d1b16">NMID: ID202603220018427</text>
+  <rect x="74" y="288" width="132" height="20" rx="10" fill="#fef3c7"/>
+  <text x="140" y="301" text-anchor="middle" font-family="Arial, sans-serif" font-weight="700" font-size="9.5" fill="#92400e">MODE SIMULASI DEMO</text>
+</svg>

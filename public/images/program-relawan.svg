@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" width="640" height="400" fill="none">
+  <rect width="640" height="400" fill="#eef5f1"/>
+  <circle cx="320" cy="195" r="136" fill="#d1fae5" fill-opacity="0.72"/>
+  <circle cx="320" cy="195" r="96" fill="#ffffff" stroke="#065f46" stroke-width="4"/>
+  <!-- Simplified archipelago nodes -->
+  <path d="M250 184C268 172 288 188 308 180C326 172 344 190 368 182C382 178 394 188 400 198" stroke="#065f46" stroke-width="6" stroke-linecap="round" stroke-dasharray="14 14"/>
+  <circle cx="252" cy="184" r="10" fill="#d97706"/>
+  <circle cx="310" cy="180" r="12" fill="#065f46"/>
+  <circle cx="372" cy="182" r="10" fill="#d97706"/>
+  <!-- Compass needle -->
+  <path d="M320 118L334 156L320 148L306 156L320 118Z" fill="#b45309"/>
+  <!-- People silhouettes -->
+  <g transform="translate(132, 224)">
+    <circle cx="36" cy="24" r="20" fill="#065f46"/>
+    <path d="M4 96C4 66 20 52 36 52C52 52 68 66 68 96" fill="#065f46"/>
+  </g>
+  <g transform="translate(436, 224)">
+    <circle cx="36" cy="24" r="20" fill="#b45309"/>
+    <path d="M4 96C4 66 20 52 36 52C52 52 68 66 68 96" fill="#b45309"/>
+  </g>
+  <path d="M204 282C264 316 376 316 436 282" stroke="#065f46" stroke-width="4" stroke-linecap="round" stroke-dasharray="8 8"/>
+</svg>

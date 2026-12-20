@@ -2,13 +2,14 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Amir App",
-    short_name: "AmirApp",
-    description: "Amir App Progressive Web App",
+    name: "Yayasan Cahaya Ilmu Nusantara",
+    short_name: "Cahaya Ilmu",
+    description:
+      "Portal resmi Yayasan Cahaya Ilmu Nusantara — beasiswa yatim/dhuafa, perpustakaan desa, relawan pengajar, dan laporan transparansi dana terbuka.",
     start_url: "/",
     display: "standalone",
-    background_color: "#ffffff",
-    theme_color: "#000000",
+    background_color: "#f9faf9",
+    theme_color: "#065f46",
     icons: [
       {
         src: "/icon-192x192.png",
