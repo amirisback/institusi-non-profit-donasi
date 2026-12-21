@@ -101,7 +101,7 @@ export default async function Home() {
           <div className="lg:col-span-6">
             <div className="overflow-hidden rounded-3xl border border-border bg-muted shadow-sm">
               <Image
-                src="/images/hero-community.svg"
+                src="/images/hero-community.webp"
                 alt="Ilustrasi gerakan pendidikan dan perpustakaan desa Yayasan Cahaya Ilmu Nusantara"
                 width={800}
                 height={600}
